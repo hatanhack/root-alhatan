@@ -1,4 +1,8 @@
-# RootMe
+          > cd root-alhatan 
+        
+          > chmod 777 rootme.sh
+        
+          > bash rootme.sh  # RootMe
 This tool will root your termux without superuser no root required note : it's not a absolute root it is a mini kali linux os running virtually on termux:
 
 Boot2Root
@@ -33,7 +37,7 @@ choose your type of install
 
 
 بعد تشغيل الاداة اختار رقم واحد او اثنين
-ونتظر التثبيت وشكرا صدام الشرعبي
+ونتظر التثبيت وشكرا هتان الهتان
 
 
 now it will automatically install all requirements and root your termux wait for a while it will install when it sucsessfully installed just restart your termux to become Root user or type root to become root user
@@ -44,12 +48,7 @@ Note: It's not a absolute root it is a mini kali linux os running virtually on t
 
 <img src="content://com.android.chrome.FileProvider/images/screenshot/1607633501570-1146306159.jpg" width="200px" height="200px"/>
 
-يوتيوب
 
-https://youtube.com/channel/UCGmfv3D0tcKvHp8Tolf6Yqw
-قناتي علـّۓ. التلجرام
-
-https://t.me/termuxalhatan
 
 # المدونة
 
